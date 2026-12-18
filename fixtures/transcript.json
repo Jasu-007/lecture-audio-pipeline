@@ -1,0 +1,19 @@
+{
+  "segments": [
+    {
+      "start": 0.25,
+      "end": 8.5,
+      "text": "Opportunity cost is the value of the next-best alternative forgone."
+    },
+    {
+      "start": 8.5,
+      "end": 17.2,
+      "text": "If a paid shift is your best alternative to an hour of tutoring, the forgone pay is one cost to consider."
+    },
+    {
+      "start": 17.2,
+      "end": 23,
+      "text": "Compare the best alternative, not every alternative added together."
+    }
+  ]
+}

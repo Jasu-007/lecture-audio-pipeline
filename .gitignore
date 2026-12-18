@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+__pycache__/
+output/
+*.mp3
+*.wav
+*.m4a
+*.mp4
+transcript.json
+!fixtures/transcript.json
+structured_notes.json
+lecture_notes.md
+flashcards.csv
+

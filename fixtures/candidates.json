@@ -1,0 +1,26 @@
+{
+  "cornell_notes": [
+    {
+      "segment_id": "S0002",
+      "quote": "If a paid shift is your best alternative to an hour of tutoring, the forgone pay is one cost to consider.",
+      "cue_question": "How can tutoring have a cost even if no money is paid?",
+      "main_concept": "Forgone income",
+      "supporting_explanation": "The next-best use of the tutoring hour could have earned wages."
+    },
+    {
+      "segment_id": "S0003",
+      "quote": "Compare the best alternative, not every alternative added together.",
+      "cue_question": "Which alternatives enter the opportunity-cost calculation?",
+      "main_concept": "Next-best alternative",
+      "supporting_explanation": "Use the best mutually exclusive alternative, not the sum of them."
+    }
+  ],
+  "glossary": [
+    {
+      "segment_id": "S0001",
+      "quote": "Opportunity cost is the value of the next-best alternative forgone.",
+      "term": "opportunity cost",
+      "definition": "The value of the best alternative given up."
+    }
+  ]
+}
